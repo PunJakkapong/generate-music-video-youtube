@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Video Playlist Creator</title>
+</head>
+<body>
+    <h1>Video Playlist Creator</h1>
+    <form action="/create_video" method="post" enctype="multipart/form-data">
+        <label for="cover">Cover Image or Video:</label><br>
+        <input type="file" id="cover" name="cover" accept="image/*,video/*" required><br><br>
+
+        <label for="audio">Audio Files:</label><br>
+        <input type="file" id="audio" name="audio" accept="audio/*" multiple required><br><br>
+
+        <input type="submit" value="Create Video">
+    </form>
+</body>
+</html>
