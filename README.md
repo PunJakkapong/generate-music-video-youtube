@@ -37,6 +37,17 @@ You can download a pre-built binary from the [FFmpeg website](https://ffmpeg.org
    ```bash
    npm start
    ```
+   The application will check if FFmpeg is installed and accessible. If not, it will display an error message and exit.
 
 3. **Open your browser:**
    Navigate to `http://localhost:3000` to use the application.
+
+## Troubleshooting
+
+### `Error: spawn ffmpeg ENOENT`
+
+This error means that the application could not find the `ffmpeg` executable. To fix this, please ensure that:
+1. FFmpeg is installed on your system.
+2. The directory containing the `ffmpeg` executable is included in your system's `PATH` environment variable.
+
+You can verify the installation by running `ffmpeg -version` in your terminal. If this command works, the application should be able to find it as well.
