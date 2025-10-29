@@ -1,10 +1,11 @@
 # Video Playlist Creator
 
-This script creates a video playlist from a list of audio files and a cover image or video. This is useful for creating a single video file from a music album or a podcast series to upload to platforms like YouTube.
+This application creates a video playlist from a list of audio files and a cover image or video. This is useful for creating a single video file from a music album or a podcast series to upload to platforms like YouTube.
 
 ## Prerequisites
 
-- Python 3
+- Node.js
+- npm
 - FFmpeg
 
 ### FFmpeg Installation
@@ -27,16 +28,15 @@ You can download a pre-built binary from the [FFmpeg website](https://ffmpeg.org
 
 ## Usage
 
-The script takes a cover file (image or video), one or more audio files, and an output file name.
+1. **Install dependencies:**
+   ```bash
+   npm install
+   ```
 
-```bash
-python3 create_playlist.py -c <cover_image_or_video> -a <audio_file_1> <audio_file_2> ... -o <output_video_file>
-```
+2. **Run the application:**
+   ```bash
+   npm start
+   ```
 
-### Example
-
-```bash
-python3 create_playlist.py -c cover.png -a song1.mp3 song2.mp3 song3.mp3 -o output/playlist.mp4
-```
-
-This command will create a video file named `playlist.mp4` in the `output` directory. The video will display `cover.png` as the visual, and the audio will be a concatenation of `song1.mp3`, `song2.mp3`, and `song3.mp3`.
+3. **Open your browser:**
+   Navigate to `http://localhost:3000` to use the application.
